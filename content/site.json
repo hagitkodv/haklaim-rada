@@ -1,98 +1,95 @@
 {
   "event": {
     "title": "החקלאים באים לראדא🌾",
-    "subtitle": "יריד סוכות תוצרת ישראלית ישירות מהחקלאים",
+    "subtitle": "תוצרת ישראלית ישירות מהחקלאים",
     "intro": "פוגשים את החקלאים, מזמינים מראש, אוספים ביריד ותומכים בחקלאות ובעסקים ישראלים ❤️",
-    "date": "יום חמישי ה24.9",
-    "time": "14:30-16:00",
+    "date": "יום חמישי 10.12.2026",
+    "time": "12:00-13:00",
     "location": "חברת ראדא",
-    "notes": "חלק מהחקלאים יגיעו עם תוצרת למכירה במקום, חלקם יביאו הזמנות מראש וגם מעט ספיירים, וחלקם יביאו הזמנות מראש בלבד. מומלץ להזמין מראש כדי להבטיח שהמוצרים יחכו לכם ביריד."
+    "notes": "החקלאים יביאו הזמנות מראש בלבד. הקדימו להזמין כדי להבטיח שהתוצרת תחכה לכם. הזמנות יתקבלו עד יום רביעי ב־21:00."
   },
   "farmers": [
     {
       "name": "רגב עץ – עידו",
-      "category": "מכירה במקום",
+      "category": "הזמנה מראש",
       "emoji": "🪵✨",
       "location": "תושב הצפון",
       "description": "קרשי הגשה, אגרטלים ומזוזות מעץ. מתנה נפלאה לחג ותמיכה בעסק של מילואימניק תושב הצפון.",
       "order_url": "",
       "info_url": "https://www.instagram.com/regev_etz/",
-      "images": ["./images/REGEVETZ1.jpeg", "./images/REGEVETZ2.jpeg"]
+      "images": [
+        "./images/REGEVETZ1.jpeg",
+        "./images/REGEVETZ2.jpeg"
+      ]
     },
     {
       "name": "אלכס קרימר – מעלה גמלא",
-      "category": "הזמנה מראש + ספיירים למכירה במקום",
-      "emoji": "🥭🫘✨",
+      "category": "הזמנה מראש",
+      "emoji": "🌴🍊🥑",
       "location": "מעלה גמלא",
-      "description": "מנגו עומר, מנגו שלי ותמר מג'הול סופר עסיסי.",
-      "products": "נגו עומר / מנגו שלי כ5 ק״ג 60 ₪\nתמר מג'הול כ1 ק״ג 35 ₪",
+      "description": "תפוזים, אבוקדו ותמרים.",
+      "products": "תפוזים ניהול כ־3 ק״ג 18₪\nאבוקדו אטינגר כ־2 ק״ג 16₪\nתמר מג'הול סופר עסיסי מארז 1 ק״ג 35₪ | 3 יח׳ 90₪\nתמר מג'הול סופר עסיסי ענק באריזת בונבון 500 גרם 25₪\nתמר לח חייאני מארז 1 ק״ג 25₪ | 3 יח׳ 60₪\nתמר חצי יבש חלאווי מארז 1 ק״ג 25₪\nתמר יבש אמרי, מתאים לספורטאים, מארז 1 ק״ג 25₪",
       "order_url": "https://mypips.app/mangokreimer",
       "info_url": "",
-      "images": ["./images/ALEXMANGO.jpeg"]
-    },
-    {
-      "name": "שרון עשבי – לחמי מחמצת",
-      "category": "הזמנה מראש + ספיירים למכירה במקום",
-      "emoji": "🍞✨",
-      "location": "",
-      "description": "לחמי מחמצת טריים לחג.",
-      "products": "לחם מחמצת כפרי 35 ₪\nלחם מחמצת פועלים 35 ₪",
-      "order_url": "https://links.payboxapp.com/EgrQCX9BC6b",
-      "info_url": "",
-      "images": ["./images/SHARONLECHEM.jpeg"]
-    },
-    {
-      "name": "עודד שליסר – עין עירון",
-      "category": "הזמנה מראש + ספיירים למכירה במקום",
-      "emoji": "🥑✨",
-      "location": "עין עירון",
-      "description": "אבוקדו מזן גליל.",
-      "products": "כ2 ק״ג 20 ₪",
-      "order_url": "https://links.payboxapp.com/EaVA61hpF6b",
-      "info_url": "",
-      "images": ["./images/ODEDAVOCADO.jpeg"]
+      "images": [
+        "./images/ALEXMANGO.jpeg"
+      ]
     },
     {
       "name": "משק ביידר – נתיב העשרה",
-      "category": "בעיקר הזמנות מראש + מעט ספיירים",
+      "category": "הזמנה מראש",
       "emoji": "🫐✨",
       "location": "עוטף עזה",
-      "description": "פטל, קונפיטורות, שוקולד, ליקר פטל, רטבים וסבונים.",
-      "order_url": "https://greeninvoice.shop/petelofer",
+      "description": "קונפיטורות ורטבים במלאי מוגבל.",
+      "products": "קונפיטורות נפלאות למילוי הסופגניות בטעמי פירות יער, תות ופטל – צנצנת 230 גרם 20₪\nרטבים: רימונים, תות, צ׳ילי תות ופירות יער – בקבוק 250 גרם 30₪ | 2 ב 50₪",
+      "order_url": "https://wa.me/972544237257",
       "info_url": "",
-      "images": ["./images/baider.jpeg"]
+      "images": [
+        "./images/baider.jpeg"
+      ]
     },
     {
       "name": "מכוורת פז – אורן פז",
-      "category": "בעיקר הזמנות מראש + מעט ספיירים",
+      "category": "הזמנה מראש",
       "emoji": "🍯✨",
       "location": "כפר חיים",
       "description": "דבש פרחי בר, דבש הדרים, דבש אבוקדו ויערת דבש.",
-      "products": "350 גרם 25 ₪\nחצי קילו 30 ₪\n1 ק״ג 55 ₪\n1.5 ק״ג 75 ₪",
+      "products": "350 גרם 25₪\nחצי קילו 30₪\n1 ק״ג 55₪\n1.5 ק״ג 75₪",
       "order_url": "https://links.payboxapp.com/rrMwGF68D6b",
       "info_url": "",
-      "images": ["./images/DVASHPAZ.jpeg", "./images/DVASHPAZ2.jpeg", "./images/DVASHPAZ3.jpeg"]
-    },
-    {
-      "name": "משק דניאל – שדה יצחק",
-      "category": "בעיקר הזמנות מראש + מעט ספיירים",
-      "emoji": "🍅🥬🌶️🥒🌽💐",
-      "location": "שדה יצחק",
-      "description": "פרחים, ירקות, עציצים וכלים.",
-      "order_url": "https://www.meshekdaniel.shop",
-      "info_url": "",
-      "images": ["./images/DANIELFLOWERS2.jpeg", "./images/DANIELFLOWERS3", "./images/DANIELBOX.jpeg"]
+      "images": [
+        "./images/DVASHPAZ.jpeg",
+        "./images/DVASHPAZ2.jpeg",
+        "./images/DVASHPAZ3.jpeg"
+      ]
     },
     {
       "name": "שמן ברמה",
-      "category": "הזמנות מראש בלבד",
+      "category": "הזמנה מראש",
       "emoji": "🫒✨",
       "location": "קיבוץ גשור, דרום רמת הגולן",
       "description": "שמן זית וסבונים.",
       "products": "ההזמנות יגיעו ביום ראשון.",
       "order_url": "https://shemenbarama.com/product-category/groups/",
       "info_url": "",
-      "images": ["./images/SHEMENBARAMA1.jpeg", "./images/SHEMENBARAMA2.jpeg", "./images/SHEMENBARAMA3.jpeg"]
+      "images": [
+        "./images/SHEMENBARAMA1.jpeg",
+        "./images/SHEMENBARAMA2.jpeg",
+        "./images/SHEMENBARAMA3.jpeg"
+      ]
+    },
+    {
+      "name": "האיכר – עמי חצרוני",
+      "category": "הזמנה מראש",
+      "emoji": "🍓✨",
+      "location": "אבן יהודה",
+      "description": "תותים. גם טעים וגם תמיכה בעסק של מילואימניק.",
+      "products": "קופסה 250 גרם 10₪\nקופסה חצי ק״ג 20₪",
+      "order_url": "https://links.payboxapp.com/QSHQWOaHF8b",
+      "info_url": "",
+      "images": [
+        "./images/ami-strawberries.webp"
+      ]
     }
   ]
 }
