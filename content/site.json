@@ -21,7 +21,7 @@
     "./images/REGEVETZ1.jpeg",
     "./images/REGEVETZ2.jpeg"
   ],
-  "products": "\n\n\n\n\n\n\n\n"
+  "products": "\n\n\n\n\n\n\n\n\n\n"
 },    {
       "name": "אלכס קרימר – מעלה גמלא",
       "category": "הזמנה מראש",
@@ -69,7 +69,7 @@
       "emoji": "🫒✨",
       "location": "קיבוץ גשור, דרום רמת הגולן",
       "description": "שמן זית וסבונים\nכנסו לקישור להזמנה לצפייה בפרטים",
-      "products": "\n\n",
+      "products": "\n\n\n",
       "order_url": "https://shemenbarama.com/product-category/groups/",
       "info_url": "",
       "images": [
@@ -88,7 +88,7 @@
       "order_url": "https://links.payboxapp.com/QSHQWOaHF8b",
       "info_url": "",
       "images": [
-        "./images/ami-strawberries.webp"
+        "./images/ami-strawberries.jpeg"
       ]
     }
   ]
